@@ -1,8 +1,9 @@
-"""Watch a folder for new .mp4 files and convert each to MP3 with convertmp4to3.py.
+"""Watch a folder for .mp4/.webm videos and convert each to MP3 with convertmp4to3.py.
 
-Usage: python video_watcher.py [folder]   (default: ~/Videos/Captures)
+The folder is read from watch_folder.txt next to this script (default: ~/Videos/Captures).
 Managed by manage.ps1 (Windows scheduled task) or manage.sh (Linux systemd user service).
 """
+import contextlib
 import json
 import logging
 import os
@@ -18,9 +19,28 @@ from watchdog.events import FileSystemEventHandler
 from watchdog.observers import Observer
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-WATCH_DIR = os.path.abspath(sys.argv[1] if len(sys.argv) > 1
-                            else os.path.join(os.path.expanduser("~"), "Videos", "Captures"))
+CONFIG_FILE = os.path.join(HERE, "watch_folder.txt")
+
+
+def read_watch_dir():
+    """First path in watch_folder.txt that exists on this computer (so one file can list a Windows
+    and a Linux folder); else its first path, so the error names it; else ~/Videos/Captures."""
+    paths = []
+    try:
+        with open(CONFIG_FILE, encoding="utf-8-sig") as f:  # -sig: Notepad/PowerShell may add a BOM
+            for line in f:
+                line = line.strip().strip("\"'")
+                if line and not line.startswith("#"):
+                    paths.append(os.path.abspath(os.path.expanduser(line)))
+    except FileNotFoundError:
+        pass
+    return next((p for p in paths if os.path.isdir(p)), paths[0] if paths else
+                os.path.abspath(os.path.join(os.path.expanduser("~"), "Videos", "Captures")))
+
+
+WATCH_DIR = read_watch_dir()
 CONVERTER = os.path.join(HERE, "convertmp4to3.py")
+VIDEO_EXTS = (".mp4", ".webm")   # .webm: Ubuntu/GNOME's built-in screen recorder
 STATE_FILE = os.path.join(HERE, "processed_videos.json")
 LOG_FILE = os.path.join(HERE, "video_watcher.log")
 LOCK_PORT = 47653          # single-instance guard: only one process can bind it
@@ -66,7 +86,7 @@ def mp3_path_for(video):
 
 def is_candidate(path):
     name = os.path.basename(path)
-    return (name.lower().endswith(".mp4") and not name.startswith(("~", "."))
+    return (name.lower().endswith(VIDEO_EXTS) and not name.startswith(("~", "."))
             and os.path.dirname(os.path.abspath(path)) == WATCH_DIR)
 
 
@@ -167,6 +187,9 @@ def main():
     except OSError:
         log.info("Another watcher instance is already running; exiting.")
         return
+    if not os.path.isdir(WATCH_DIR):
+        log.error("Watch folder not found: %s  (set the right path in %s)", WATCH_DIR, CONFIG_FILE)
+        sys.exit(1)
     state.update(load_state())
     threading.Thread(target=worker, daemon=True).start()
     observer = Observer()
@@ -176,7 +199,10 @@ def main():
     # catch up on videos that arrived while the watcher was off (or before it was installed)
     for name in sorted(os.listdir(WATCH_DIR)):
         path = os.path.join(WATCH_DIR, name)
-        if path not in state and not os.path.exists(mp3_path_for(path)):
+        if name.endswith(".partial.mp3"):  # left by a killed conversion; that video is redone below
+            with contextlib.suppress(OSError):
+                os.remove(path)
+        elif path not in state and not os.path.exists(mp3_path_for(path)):
             enqueue(path, "existing")
     while observer.is_alive():
         observer.join(5)

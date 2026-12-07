@@ -3,8 +3,20 @@ import os
 import sys
 
 def convert_mp4_to_mp3(mp4_path, mp3_path):
+    # Write under a temp name and rename only when complete, so a conversion that is killed
+    # (stop/restart/shutdown) never leaves a half-written MP3 that looks finished.
+    # The name must still end in .mp3: ffmpeg picks the format from it.
+    tmp = mp3_path[:-len(".mp3")] + ".partial.mp3"
     clip = mp.VideoFileClip(mp4_path)
-    clip.audio.write_audiofile(mp3_path)
+    try:
+        if clip.audio is None:  # e.g. a screen recording made without sound
+            sys.exit("no audio track in this video, nothing to convert")
+        clip.audio.write_audiofile(tmp)
+        os.replace(tmp, mp3_path)
+    finally:
+        clip.close()
+        if os.path.exists(tmp):
+            os.remove(tmp)
 
 if __name__ == "__main__":
     mp4_file = "Call_Finaance_not_imp.mp4"

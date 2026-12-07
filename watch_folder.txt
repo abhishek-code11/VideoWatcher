@@ -1,0 +1,5 @@
+# Folders to watch: every .mp4 or .webm video saved there is converted to MP3.
+# One path per line. Each computer uses the first one that exists on it, so one file works on Windows and Ubuntu.
+# After editing, run: manage.ps1 restart  (Ubuntu/Linux: bash manage.sh restart)
+~/Videos/Captures
+~/Videos/Screencasts

@@ -1,0 +1,6 @@
+# machine-specific state, recreated automatically
+processed_videos.json
+processed_videos.json.tmp
+video_watcher.log
+.venv/
+__pycache__/
