@@ -1,7 +1,7 @@
 """Watch a folder for new .mp4 files and convert each to MP3 with convertmp4to3.py.
 
-Usage: pythonw video_watcher.py [folder]   (default: ~/Videos/Captures)
-Managed by manage.ps1 / the "VideoToMp3Watcher" scheduled task.
+Usage: python video_watcher.py [folder]   (default: ~/Videos/Captures)
+Managed by manage.ps1 (Windows scheduled task) or manage.sh (Linux systemd user service).
 """
 import json
 import logging
@@ -173,9 +173,14 @@ def main():
     observer.schedule(Handler(), WATCH_DIR, recursive=False)
     observer.start()
     log.info("Watcher started (pid %s), watching %s", os.getpid(), WATCH_DIR)
+    # catch up on videos that arrived while the watcher was off (or before it was installed)
+    for name in sorted(os.listdir(WATCH_DIR)):
+        path = os.path.join(WATCH_DIR, name)
+        if path not in state and not os.path.exists(mp3_path_for(path)):
+            enqueue(path, "existing")
     while observer.is_alive():
         observer.join(5)
-    log.error("Observer stopped unexpectedly; exiting so the scheduled task restarts it")
+    log.error("Observer stopped unexpectedly; exiting so the service manager restarts it")
     sys.exit(1)
 
 

@@ -10,7 +10,7 @@ $Dir = $PSScriptRoot
 $Log = Join-Path $Dir 'video_watcher.log'
 $User = "$env:USERDOMAIN\$env:USERNAME"
 # files that must survive an accidental delete; the json/log are recreated automatically if lost
-$Protected = 'video_watcher.py', 'convertmp4to3.py', 'manage.ps1', 'requirements.txt', 'README.md'
+$Protected = 'video_watcher.py', 'convertmp4to3.py', 'manage.ps1', 'manage.sh', 'requirements.txt', 'README.md'
 
 function Get-Watcher {
     Get-CimInstance Win32_Process -Filter "Name like 'python%'" |
