@@ -1,0 +1,145 @@
+2026-11-01 00:21:16,517 INFO Watcher started (pid 36652), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-01 00:21:49,482 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\zz watcher test (1) & #2.mp4
+2026-11-01 00:21:49,484 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\zz watcher test (1) & #2.mp4
+2026-11-01 00:22:21,513 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\zz watcher test (1) & #2.mp4
+2026-11-01 00:22:30,526 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\zz watcher test (1) & #2.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_zz watcher test (1) & #2_Output.mp3 (9s)
+2026-11-01 00:22:49,115 INFO Watcher started (pid 40500), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-01 00:22:55,582 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\zz watcher test (1) & #2.mp4
+2026-11-01 00:22:55,582 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\zz broken.mp4
+2026-11-01 00:22:55,582 INFO SKIP C:\Users\abhishek.bhavsar\Videos\Captures\zz watcher test (1) & #2.mp4: already converted
+2026-11-01 00:22:55,582 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\zz broken.mp4
+2026-11-01 00:23:11,593 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\zz broken.mp4
+2026-11-01 00:23:15,348 ERROR FAILED C:\Users\abhishek.bhavsar\Videos\Captures\zz broken.mp4 (4s): exit code 1: synth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband
+
+  libavutil      59. 39.100 / 59. 39.100
+
+  libavcodec     61. 19.100 / 61. 19.100
+
+  libavformat    61.  7.100 / 61.  7.100
+
+  libavdevice    61.  3.100 / 61.  3.100
+
+  libavfilter    10.  4.100 / 10.  4.100
+
+  libswscale      8.  3.100 /  8.  3.100
+
+  libswresample   5.  3.100 /  5.  3.100
+
+  libpostproc    58.  3.100 / 58.  3.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0000019395a41bc0] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0000019395a41bc0] moov atom not found
+
+[in#0 @ 0000019395a417c0] Error opening input: Invalid data found when processing input
+
+Error opening input file C:\Users\abhishek.bhavsar\Videos\Captures\zz broken.mp4.
+
+Error opening input files: Invalid data found when processing input
+2026-11-01 00:23:44,931 INFO Watcher started (pid 8512), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-01 00:23:48,516 INFO Another watcher instance is already running; exiting.
+2026-11-01 00:26:15,799 INFO Watcher started (pid 17176), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-01 00:26:36,540 INFO Watcher started (pid 27392), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-01 00:40:21,861 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\delete.mp4
+2026-11-01 00:40:21,864 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\delete.mp4
+2026-11-01 00:40:37,871 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\delete.mp4
+2026-11-01 00:40:42,727 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\delete.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_delete_Output.mp3 (5s)
+2026-11-01 00:54:59,974 INFO Watcher started (pid 17984), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-01 00:55:18,123 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\zz move test & 3.mp4
+2026-11-01 00:55:18,123 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\zz move test & 3.mp4
+2026-11-01 00:55:50,420 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\zz move test & 3.mp4
+2026-11-01 00:56:03,659 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\zz move test & 3.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_zz move test & 3_Output.mp3 (13s)
+2026-11-01 00:56:55,993 INFO Watcher started (pid 23128), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-01 00:57:11,626 INFO Watcher started (pid 26608), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-01 01:03:35,981 INFO Watcher started (pid 40044), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-01 01:03:59,690 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\zz final test.mp4
+2026-11-01 01:03:59,690 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\zz final test.mp4
+2026-11-01 01:04:31,725 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\zz final test.mp4
+2026-11-01 01:04:37,836 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\zz final test.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_zz final test_Output.mp3 (6s)
+2026-11-01 01:05:00,955 INFO Watcher started (pid 41376), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-01 01:11:14,945 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\Recording 2026-10-28 122210.mp4
+2026-11-01 01:11:14,946 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\Recording 2026-10-29 144300.mp4
+2026-11-01 01:11:14,946 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\Call_Finaance_not_imp.mp4
+2026-11-01 01:11:14,946 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\Recording 2026-10-28 122210.mp4
+2026-11-01 01:11:14,946 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\MidYear_Sprint_Review.mp4
+2026-11-01 01:11:14,947 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\Recording 2026-10-30 123850.mp4
+2026-11-01 01:11:14,947 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\Documentation_Standard_math.mp4
+2026-11-01 01:11:31,103 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\Recording 2026-10-28 122210.mp4
+2026-11-01 01:11:52,715 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\Delete2_22222222.mp4
+2026-11-01 01:12:00,545 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\15_10_backlog.mp4
+2026-11-01 01:12:00,545 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\AI_Powered_pull_request.mp4
+2026-11-01 01:12:00,545 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\backlog_refinement 17-09.mp4
+2026-11-01 01:12:00,545 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\BatchRetrosyntesisDiscussion.mp4
+2026-11-01 01:12:00,546 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\BitWarden-train1.mp4
+2026-11-01 01:12:00,546 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\DownloadCreditLimit.mp4
+2026-11-01 01:12:00,546 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\GOStarAI.mp4
+2026-11-01 01:12:00,546 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\mAb-1Discussion.mp4
+2026-11-01 01:12:00,547 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\mAb-2Discussion.mp4
+2026-11-01 01:12:00,547 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\Nagraj_GoalSetting_1st.mp4
+2026-11-01 01:12:00,547 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\Nagraj_KRA_1.mp4
+2026-11-01 01:12:00,547 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\part_1_Move_TO_NGC.mp4
+2026-11-01 01:12:00,547 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\Review_TPD&SM_merge.mp4
+2026-11-01 01:12:00,547 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\SprintpLAnning_21-10.mp4
+2026-11-01 01:12:00,548 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\SP_client-delivery-tracker.mp4
+2026-11-01 01:12:00,548 INFO DETECTED (modified): C:\Users\abhishek.bhavsar\Videos\Captures\TechConnect.mp4
+2026-11-01 01:12:06,047 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\Recording 2026-10-28 122210.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_Recording 2026-10-28 122210_Output.mp3 (35s)
+2026-11-01 01:12:06,047 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\Recording 2026-10-29 144300.mp4
+2026-11-01 01:12:22,060 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\Recording 2026-10-29 144300.mp4
+2026-11-01 01:12:59,908 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\Recording 2026-10-29 144300.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_Recording 2026-10-29 144300_Output.mp3 (38s)
+2026-11-01 01:12:59,908 WARNING SKIP C:\Users\abhishek.bhavsar\Videos\Captures\Call_Finaance_not_imp.mp4: C:\Users\abhishek.bhavsar\Videos\Captures\mp3_Call_Finaance_not_imp_Output.mp3 already exists, not overwriting
+2026-11-01 01:12:59,908 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\MidYear_Sprint_Review.mp4
+2026-11-01 01:13:15,923 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\MidYear_Sprint_Review.mp4
+2026-11-01 01:14:22,033 INFO Watcher started (pid 23164), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-01 01:14:28,413 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\Delete2_22222222.mp4
+2026-11-01 01:14:28,414 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\Delete2_22222222.mp4
+2026-11-01 01:14:44,421 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\Delete2_22222222.mp4
+2026-11-01 01:14:49,455 ERROR FAILED C:\Users\abhishek.bhavsar\Videos\Captures\Delete2_22222222.mp4 (5s): exit code 1: result[in_time] = self.buffer[indices] | ~~~~~~~~~~~^^^^^^^^^ | IndexError: index -75633 is out of bounds for axis 0 with size 0
+2026-11-03 15:24:41,929 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\Sprint_Planning_03-11.mp4
+2026-11-03 15:24:41,956 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\Sprint_Planning_03-11.mp4
+2026-11-03 15:33:44,715 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\Sprint_Planning_03-11.mp4
+2026-11-03 15:36:15,477 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\Sprint_Planning_03-11.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_Sprint_Planning_03-11_Output.mp3 (151s)
+2026-11-05 11:40:59,375 INFO Watcher started (pid 12616), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-05 23:37:13,860 INFO Watcher started (pid 2528), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-15 15:22:42,445 INFO Watcher started (pid 17672), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-16 14:25:19,308 INFO Watcher started (pid 7864), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-16 22:47:06,187 INFO Watcher started (pid 17508), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-18 14:10:04,714 INFO Watcher started (pid 17704), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-19 10:35:07,866 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\Navigation-HeatMap.mp4
+2026-11-19 10:35:07,891 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\Navigation-HeatMap.mp4
+2026-11-19 10:35:23,910 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\Navigation-HeatMap.mp4
+2026-11-19 10:36:02,417 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\Navigation-HeatMap.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_Navigation-HeatMap_Output.mp3 (39s)
+2026-11-20 16:42:37,565 INFO Watcher started (pid 13340), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-23 13:51:26,816 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\TPDSM_1.mp4
+2026-11-23 13:51:28,073 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\TPDSM_1.mp4
+2026-11-23 13:51:45,011 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\TPDSM_1.mp4
+2026-11-23 13:53:05,531 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\TPDSM_1.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_TPDSM_1_Output.mp3 (81s)
+2026-11-23 20:42:50,562 INFO Watcher started (pid 3336), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-25 16:33:42,907 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\TPDSM_2.mp4
+2026-11-25 16:33:42,945 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\TPDSM_2.mp4
+2026-11-25 16:34:11,970 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\TPDSM_2.mp4
+2026-11-25 16:35:50,095 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\TPDSM_2.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_TPDSM_2_Output.mp3 (98s)
+2026-11-26 13:45:42,319 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\admin_changes_column_Swetha.mp4
+2026-11-26 13:45:42,332 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\admin_changes_column_Swetha.mp4
+2026-11-26 13:45:58,454 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\admin_changes_column_Swetha.mp4
+2026-11-26 13:46:19,411 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\admin_changes_column_Swetha.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_admin_changes_column_Swetha_Output.mp3 (21s)
+2026-11-27 15:32:11,642 INFO Watcher started (pid 16788), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-11-28 13:38:38,965 INFO Watcher started (pid 16728), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-12-01 12:09:08,150 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\SpringReview-1-12mp4.mp4
+2026-12-01 12:09:08,458 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\SpringReview-1-12mp4.mp4
+2026-12-01 12:14:35,442 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\SpringReview-1-12mp4.mp4
+2026-12-01 12:15:24,727 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\SpringReview-1-12mp4.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_SpringReview-1-12mp4_Output.mp3 (49s)
+2026-12-01 14:30:11,696 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\SprintReview-1-12.mp4
+2026-12-01 14:30:11,698 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\SprintReview-1-12.mp4
+2026-12-01 14:30:27,721 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\SprintReview-1-12.mp4
+2026-12-01 14:31:09,419 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\SprintReview-1-12.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_SprintReview-1-12_Output.mp3 (42s)
+2026-12-01 14:52:23,897 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\sPRINT_pLANNING_1-12.mp4
+2026-12-01 14:52:23,902 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\sPRINT_pLANNING_1-12.mp4
+2026-12-01 14:52:39,919 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\sPRINT_pLANNING_1-12.mp4
+2026-12-01 14:53:05,892 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\sPRINT_pLANNING_1-12.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_sPRINT_pLANNING_1-12_Output.mp3 (26s)
+2026-12-01 18:01:46,298 INFO DETECTED (created): C:\Users\abhishek.bhavsar\Videos\Captures\Bug_FIX.mp4
+2026-12-01 18:01:46,302 INFO WAITING for file to finish writing: C:\Users\abhishek.bhavsar\Videos\Captures\Bug_FIX.mp4
+2026-12-01 18:02:02,329 INFO START conversion: C:\Users\abhishek.bhavsar\Videos\Captures\Bug_FIX.mp4
+2026-12-01 18:02:15,982 INFO DONE C:\Users\abhishek.bhavsar\Videos\Captures\Bug_FIX.mp4 -> C:\Users\abhishek.bhavsar\Videos\Captures\mp3_Bug_FIX_Output.mp3 (14s)
+2026-12-03 12:28:05,616 INFO Watcher started (pid 17160), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-12-03 12:43:42,682 INFO Watcher started (pid 7504), watching C:\Users\abhishek.bhavsar\Videos\Captures
+2026-12-06 20:01:11,616 INFO Watcher started (pid 17892), watching C:\Users\abhishek.bhavsar\Videos\Captures
